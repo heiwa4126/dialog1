@@ -2,17 +2,17 @@
 	"name": "dialog1",
 	"version": "1.0.0",
 	"description": "",
+	"keywords": [],
+	"license": "ISC",
+	"author": "",
 	"main": "index.js",
 	"scripts": {
 		"start": "http-server ./src",
 		"preview": "http-server ./src",
 		"format": "biome format --write . && dprint fmt  && textlint --fix \"**/*.md\""
 	},
-	"keywords": [],
-	"author": "",
-	"license": "ISC",
-	"packageManager": "pnpm@10.11.0",
 	"devDependencies": {
 		"http-server": "^14.1.1"
-	}
+	},
+	"packageManager": "pnpm@10.11.0"
 }

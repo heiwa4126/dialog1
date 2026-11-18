@@ -8,7 +8,7 @@
 [このへん](https://www.tak-dcxi.com/article/modal-implementation-in-2025/#npm-install-%E3%81%99%E3%82%8B%E5%A0%B4%E5%90%88)
 参照。
 
-`command` / `commandfor` 属性は
+`command`/`commandfor`属性は
 は MDN にもまだ載ってない (2025-05)。
 下の「参考」参照。
 
