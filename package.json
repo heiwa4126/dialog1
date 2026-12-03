@@ -9,7 +9,10 @@
 	"scripts": {
 		"start": "http-server ./src",
 		"preview": "http-server ./src",
-		"format": "biome format --write . && dprint fmt  && textlint --fix \"**/*.md\""
+		"format": "oxfmt",
+		"lint": "oxlint",
+		"check": "oxfmt && oxlint --fix",
+		"lint-tsc": "tsc --noEmit"
 	},
 	"devDependencies": {
 		"http-server": "^14.1.1"
